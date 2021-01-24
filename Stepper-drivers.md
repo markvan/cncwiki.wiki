@@ -8,4 +8,4 @@
 > -    Systems (power and silicon)
 > -    Software (1's and 0's)
 
-[[hackaday](https://hackaday.io/project/8116-supercon-talk-a-pragmatic-guide-to-motor-controls/log/26765-scope)]
+[[Jonathan Beri, Hackaday](https://hackaday.io/project/8116-supercon-talk-a-pragmatic-guide-to-motor-controls/log/26765-scope)]
