@@ -1,4 +1,4 @@
-### Useful pages on motor control
+### [Useful pages on motor control](https://hackaday.io/project/8116-supercon-talk-a-pragmatic-guide-to-motor-controls/log/26765-scope)
 
 > Motor control is a very broad topic. It touches on traditional electronic design, power design, signals, physical properties, math, embedded systems...I actually can't think of an area it doesn't touch. There are experts in the field who spend their entire life improving the discipline. As a non-expert, I just want to make robots walk. As such, I want to know the "how" and fill in the "why" when it matters or when curiosity strikes. I hope that this talk to be similarly pragmatic and practical. You should take away what you need to make the majority of motorized projects.
 >
@@ -8,4 +8,18 @@
 > -    Systems (power and silicon)
 > -    Software (1's and 0's)
 
-[[Jonathan Beri, Hackaday](https://hackaday.io/project/8116-supercon-talk-a-pragmatic-guide-to-motor-controls/log/26765-scope)]
+
+### [How to Make a Stepper Motor Driver](https://hackaday.io/project/176000-how-to-make-a-stepper-motor-driver)
+
+> The project describes how to configure GreenPAK for a bipolar stepper motor controller. In this usage case, motor rotation is controlled using current control for each Coil. Motor torque depends on the current going through the motor's coils, and it results in motor rotation with constant torque.
+
+> In this project an example of SLG47105 usage is shown for the bipolar stepper motor. Since current flows across entire coil, bipolar motors have greater torque than in the unipolar motor case.  In brief, the SLG47105 is used as a driver for the stepper motor. The MCU controls the driver. In this design example, the driver has two modes: full step and 1/16 step.  
+
+[SLG47105 Product pages](https://www.dialog-semiconductor.com/products/slg47105)
+
+[SLG47105 Data sheet](https://www.dialog-semiconductor.com/sites/default/files/slg47105_ds_2v0.pdf)
+
+[SLG47105 on Mouser](https://www.mouser.co.uk/new/dialog-semiconductor/dialog-semi-slg47105/) including evaluation boards (scroll down to see)
+
+
+
