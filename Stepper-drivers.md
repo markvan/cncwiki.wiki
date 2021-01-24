@@ -1,3 +1,9 @@
+### [Basic motor control](https://reprap.org/wiki/Motor_control_loop)
+
+Page from the Reprap project (3D printer to print more 3D printers).
+
+
+
 ### [Useful pages on motor control](https://hackaday.io/project/8116-supercon-talk-a-pragmatic-guide-to-motor-controls/log/26765-scope)
 
 > Motor control is a very broad topic. It touches on traditional electronic design, power design, signals, physical properties, math, embedded systems...I actually can't think of an area it doesn't touch. There are experts in the field who spend their entire life improving the discipline. As a non-expert, I just want to make robots walk. As such, I want to know the "how" and fill in the "why" when it matters or when curiosity strikes. I hope that this talk to be similarly pragmatic and practical. You should take away what you need to make the majority of motorized projects.
