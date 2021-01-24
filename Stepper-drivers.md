@@ -21,5 +21,11 @@
 
 [SLG47105 on Mouser](https://www.mouser.co.uk/new/dialog-semiconductor/dialog-semi-slg47105/) including evaluation boards (scroll down to see)
 
+[Rudimentary stepper controller ](https://www.youtube.com/watch?v=bDjuvhEt0og)
+
+555 control, source your own PCBs
+
+
+
 
 
