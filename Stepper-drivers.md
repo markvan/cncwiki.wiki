@@ -31,7 +31,11 @@ Page from the Reprap project (3D printer to print more 3D printers).
 
 555 control, source your own PCBs
 
+### Wire thickness
 
+https://embeddedtronicsblog.wordpress.com/2021/01/25/stepper-motor-wire-size/
+
+https://www.rapidtables.com/calc/wire/wire-gauge-chart.html
 
 
 
