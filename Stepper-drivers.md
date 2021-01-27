@@ -27,7 +27,14 @@ Page from the Reprap project (3D printer to print more 3D printers).
 
 [SLG47105 on Mouser](https://www.mouser.co.uk/new/dialog-semiconductor/dialog-semi-slg47105/) including evaluation boards (scroll down to see)
 
-[Rudimentary stepper controller ](https://www.youtube.com/watch?v=bDjuvhEt0og)
+### Hybrid stepper motor data sheets
+
+[PrimoPal HBS series](http://www.primopal.com/primopal/files/pdf/Datasheet_Hybrid_Servo_Drives.pdf)
+
+[HB60H](http://sahel.rs/media/sah/techdocs/hb860h_manual.pdf), a bit more Chinese stylee data sheet
+
+
+### [Rudimentary stepper controller ](https://www.youtube.com/watch?v=bDjuvhEt0og)
 
 555 control, source your own PCBs
 
