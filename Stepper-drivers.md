@@ -21,17 +21,15 @@ Page from the Reprap project (3D printer to print more 3D printers).
 
 > In this project an example of SLG47105 usage is shown for the bipolar stepper motor. Since current flows across entire coil, bipolar motors have greater torque than in the unipolar motor case.  In brief, the SLG47105 is used as a driver for the stepper motor. The MCU controls the driver. In this design example, the driver has two modes: full step and 1/16 step.  
 
-[SLG47105 Product pages](https://www.dialog-semiconductor.com/products/slg47105)
-
-[SLG47105 Data sheet](https://www.dialog-semiconductor.com/sites/default/files/slg47105_ds_2v0.pdf)
-
-[SLG47105 on Mouser](https://www.mouser.co.uk/new/dialog-semiconductor/dialog-semi-slg47105/) including evaluation boards (scroll down to see)
+* [SLG47105 Product pages](https://www.dialog-semiconductor.com/products/slg47105)
+* [SLG47105 Data sheet](https://www.dialog-semiconductor.com/sites/default/files/slg47105_ds_2v0.pdf)
+* [SLG47105 on Mouser](https://www.mouser.co.uk/new/dialog-semiconductor/dialog-semi-slg47105/) including evaluation boards (scroll down to see)
 
 ### Hybrid stepper motor data sheets
 
-[PrimoPal HBS series](http://www.primopal.com/primopal/files/pdf/Datasheet_Hybrid_Servo_Drives.pdf)
-
-[HB60H](http://sahel.rs/media/sah/techdocs/hb860h_manual.pdf), a bit more Chinese stylee data sheet
+* [PrimoPal HBS series](http://www.primopal.com/primopal/files/pdf/Datasheet_Hybrid_Servo_Drives.pdf)
+* [HBS57](https://www.damencnc.com/userdata/file/2134_HBS57.pdf)
+* [HB60H](http://sahel.rs/media/sah/techdocs/hb860h_manual.pdf), a bit more Chinese stylee data sheet
 
 
 ### [Rudimentary stepper controller ](https://www.youtube.com/watch?v=bDjuvhEt0og)
