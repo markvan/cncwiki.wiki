@@ -1,4 +1,4 @@
-### sample caalc
+### Sample Calc
 
 [2.0 Nm closed look Nema 23](https://www.soprolec.com/shop/en/servomotors/74-hybrid-servomotor-20nm.html)
 
@@ -22,6 +22,8 @@ each revolution must to 1000mm/300 =3.33 <br>
 | 0.0007 | 0.0165 | The one above -- seems improbable |
 
 [[cnccookbook.com]](http://s3.cnccookbook.com/MTLatheCNCAccuracy.htm)
+
+[useful purported cnccookbook motor sizing advice](https://www.cnccookbook.com/step-and-servo-motor-sizing-software-for-cnc/)
 
 
 
