@@ -21,6 +21,8 @@ each revolution must to 1000mm/300 =3.33 <br>
 | 0.001 | 0.0254 | You can build about any model engine or complex tool with the exception of turbines and other very high rpm |
 | 0.0007 | 0.0165 | The one above -- seems improbable |
 
+[[cnccookbook.com]](http://s3.cnccookbook.com/MTLatheCNCAccuracy.htm)
+
 
 
 
