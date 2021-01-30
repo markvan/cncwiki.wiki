@@ -2,22 +2,24 @@
 
 [2.0 Nm closed look Nema 23](https://www.soprolec.com/shop/en/servomotors/74-hybrid-servomotor-20nm.html)
 
-![torgue curve](http://www.americanmotiontech.com/Upload/TorqueCurve/573S20_EC_1000.jpg)
+<img src="http://www.americanmotiontech.com/Upload/TorqueCurve/573S20_EC_1000.jpg"  width="300"  />
+
 
 chose 300rpm <br>
 want it to go 1000mm in 1 sec
 each revolution must to 1000mm/300 =3.33 <br>
 3.33 mm lead length
 
-200 1.8 degree steps per revolution
+200 1.8 degree steps per revolution is 
 0.0165 mm/step
 
-| in | mm |
-| -- | -- |
-| 0.02 | 0.508 |
-| 0.01 | 0.254 |
-| 0.005 | 0.127 |
-| 0.001 | 0.0254 |
+| in | mm | class |
+| -- | -- | -- |
+| 0.02 | 0.508 | Beginnings of “hobby class” machining accuracy |
+| 0.01 | 0.254 | Most hobby work is doable except for engines and complex parts |
+| 0.005 | 0.127 | Some engine work is now doable and parts are beginning to have a fairly finished appearance |
+| 0.001 | 0.0254 | You can build about any model engine or complex tool with the exception of turbines and other very high rpm |
+| 0.0007 | 0.0165 | The one above -- seems improbable |
 
 
 
