@@ -18,6 +18,7 @@ each revolution must to 1000mm/300 =3.33 <br>
 | 0.02 | 0.508 | Beginnings of “hobby class” machining accuracy |
 | 0.01 | 0.254 | Most hobby work is doable except for engines and complex parts |
 | 0.005 | 0.127 | Some engine work is now doable and parts are beginning to have a fairly finished appearance |
+| . | 0.01 | Suggested good for Al  [here](https://www.geospatialworld.net/blogs/5-things-cnc-machined-aluminium/) check |
 | 0.001 | 0.0254 | You can build about any model engine or complex tool with the exception of turbines and other very high rpm |
 | 0.0007 | 0.0165 | The one above -- seems improbable |
 
