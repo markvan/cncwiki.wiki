@@ -53,25 +53,14 @@ How many steps is that desired **0.127 mm** given 200 1.8 degree steps per revol
 
 <img src="http://www.americanmotiontech.com/Upload/TorqueCurve/573S20_EC_1000.jpg"  width="300"  />
 
+According to [Fab article about ballscrews](https://www.cnczone.com/forums/linear-and-rotary-motion/8813-cnc-software.html) we want 4 or 5 mm lead length ball screws. Here are some calculations for step size, and dietance travelled at 300 RPM. If we want to achieve 1 meter travel per second when moving in free air, we need a lead length greater than 3.3mm ( 1000mm/300revolutions = 3.33mm/revolution).
 
-chose 300rpm <br>
-want it to go 1000mm in 1 sec
-each revolution must to 1000mm/300 =3.33 <br>
 
-2 mm lead length
-200 1.8 degree steps per revolution is 0.01 mm/step, 0.6 m/sec at 300 rpm
-
-3.33 mm lead length <br>
-200 1.8 degree steps per revolution is 
-0.0165 mm/step, 0.999 m/sec at 300 rpm
-
-4 mm lead length <br>
-200 1.8 degree steps per revolution is 
-0.02 mm/step, 1.2 m/sec at 300 rpm
-
-5 mm lead length <br>
-200 1.8 degree steps per revolution is 
-0.025 mm/step, 1.5 m/sec at 300 rpm
+| Lead length | distance / step | speed |
+|---|---|---|
+| 3.33 mm | 0.0165 mm/step | 0.999 m |
+| 4 mm | 0.02 mm/step | 1.2 m/sec |
+| 5 mm | 0.025 mm/step | 1.5 m/sec |
 
 | in | mm | class |
 | -- | -- | -- |
