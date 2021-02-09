@@ -24,7 +24,7 @@ You can see that T7 isn't bad, but above that it can get ugly, at least for a CN
 * [Micrometer to Millimeter Conversion (um to mm)](https://www.conversion-metric.org/length/micrometer-to-millimeter)
 * [Micrometer to Inches Conversion (um to in)](https://www.inchcalculator.com/convert/micrometer-to-inch/)
 
-So say one wanted to achieve this **bold** level of accuracy over 600mm then T7 helps. Of course there is always a compounding effect of z inaccuracy in x and y, inc any sway.
+So say one wanted to achieve this **bold** level of accuracy over 600mm then T7 helps. Of course there is always a compounding effect of z inaccuracy in x and y, inc any sway. Use a zero backlash nut on rolled ballscrews like T7.
 
 | in | mm | use |
 | -- | -- | -- |
