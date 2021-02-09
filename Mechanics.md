@@ -1,8 +1,10 @@
 ### [Fab article about ballscrews](https://www.cnczone.com/forums/linear-and-rotary-motion/8813-cnc-software.html)
 
-1 micron (micrometre, µm) = 0.001 millimeters (mm) = 0.0001 centimeters (cm) = 0.000001 meter (m) = 3.9370079 x 10-5 inch and 1 inch = 25400 µm.
+[Fab article about ballscrews](https://www.cnczone.com/forums/linear-and-rotary-motion/8813-cnc-software.html) worth reading provides the following info on ballscrew accuracy, abstracted into tables with some copied words below:
 
-Some typical lead variations for different accuracy grades...
+Some typical **lead variations** for different accuracy grades...
+
+Ground ballscrews
 
 | Grade | Lead variation per 300 mm / 12" |
 |---|---|
@@ -10,12 +12,17 @@ Some typical lead variations for different accuracy grades...
 |C3 | 7um or 0.00027" |
 |C5 | 14um or 0.0005" |
 
-Above C5, we enter the rolled ballscrew range. The very best precision rolled screws can reach C5, but these are also quite expensive, not much less than a ground screw.
+Above C5, we enter the rolled ballscrew range. 
 
-T7 - 52 um or 0.002" per 300mm / 12"
-T10 - 210 um or 0.008"
+| Grade | Lead variation per 300 mm / 12" |
+|---|---|
+|T7 | 52 um or 0.002"  |
+|T10 | 210 um or 0.008" |
 
 You can see that T7 isn't bad, but above that it can get ugly, at least for a CNC machine.
+
+* [Micrometer to Millimeter Conversion (um to mm)](https://www.conversion-metric.org/length/micrometer-to-millimeter)
+* [Micrometer to Inches Conversion (um to in)](https://www.inchcalculator.com/convert/micrometer-to-inch/)
 
 
 [Bearing selector](https://products.emersonbearing.com/viewitems/standard-angular-contact-ball-bearings/light-duty-standard-angular-contact-ball-bearings?)
