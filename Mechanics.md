@@ -24,11 +24,14 @@ You can see that T7 isn't bad, but above that it can get ugly, at least for a CN
 * [Micrometer to Millimeter Conversion (um to mm)](https://www.conversion-metric.org/length/micrometer-to-millimeter)
 * [Micrometer to Inches Conversion (um to in)](https://www.inchcalculator.com/convert/micrometer-to-inch/)
 
+### See also
+
+[Tips on designing with (miniature) ballscrews](https://www.machinedesign.com/automation-iiot/article/21829166/tips-on-designing-with-miniature-ballscrews)
 
 [Bearing selector](https://products.emersonbearing.com/viewitems/standard-angular-contact-ball-bearings/light-duty-standard-angular-contact-ball-bearings?)
 
 
-### Sample Calc
+### Sample calc
 
 [2.0 Nm closed look Nema 23](https://www.soprolec.com/shop/en/servomotors/74-hybrid-servomotor-20nm.html)
 
