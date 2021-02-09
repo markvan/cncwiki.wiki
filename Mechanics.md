@@ -63,12 +63,12 @@ The [totally fabulous forum post about ballscrews](https://www.cnczone.com/forum
 
 So we want **0.127 mm** accuracy, but can a stepper motor manage that with a ballscrew? Is this obvioulsy a 'Err, yeah!" question? 
 
-Well, lets check it out:Given a stepper motor has  200 steps per revolution, each step is 1.8 degrees. 
+Well, lets check it out: Given a stepper motor has  200 steps per revolution, each step is 1.8 degrees. 
 
-Ignore for the moment microstepping: How many steps are needed in  **0.127 mm**?
+Ignore for the moment microstepping: How many steps are needed in  **0.127 mm** that we want to be able to achieve?
 
-| Lead length | Step length | *Steps in  0.127 mm* | Distance at 300rpm |
-|---|---|---|---|row 
+| Lead length | Step distance | *Steps in  0.127 mm* | Distance at 300rpm |
+|---|---|---|---|
 | 4 mm | 0.02 mm |  _6.35_ | 1.2 m |
 | 5 mm  |  0.025 mm | _5.08_ | 1.5 m/sec |
 
