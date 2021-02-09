@@ -6,18 +6,18 @@ Some typical **lead variations** for different accuracy grades...
 
 Ground ballscrews
 
-| Grade | Lead variation per 300 mm / 12" |
-|---|---|
-|C0 | 3um or 0.0001"  |
-|C3 | 7um or 0.00027" |
-|C5 | 14um or 0.0005" |
+| Grade | Lead variation per | 300 mm | 12" |
+|---|---|---|---|
+|C0 | 3um | 0.003 mm | 0.0001"  |
+|C3 | 7um | 0.007 mm | 0.00027" |
+|C5 | 14um | 0.014 mm | 0.0005" |
 
 Above C5, we enter the rolled ballscrew range. 
 
-| Grade | Lead variation per 300 mm / 12" |
-|---|---|
-|T7 | 52 um or 0.002"  |
-|T10 | 210 um or 0.008" |
+| Grade | Lead variation per | 300 mm | 12" |
+|---|---|---|---|
+|T7 | 52 um  | 0.052 mm | 0.002"  |
+|T10 | 210 | 0.21 mm | 0.008" |
 
 You can see that T7 isn't bad, but above that it can get ugly, at least for a CNC machine.
 
