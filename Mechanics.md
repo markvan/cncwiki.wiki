@@ -2,7 +2,7 @@
 
 ### Accuracy levels and accuracy needed
 
-[cnccookbook.com]](http://s3.cnccookbook.com/MTLatheCNCAccuracy.htm) discusses accuracy thus
+[cnccookbook.com](http://s3.cnccookbook.com/MTLatheCNCAccuracy.htm) discusses accuracy thus
 
 | in | mm | Accuracy level |
 | -- | -- | -- |
