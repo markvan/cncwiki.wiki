@@ -32,6 +32,13 @@ So say one wanted to achieve this **bold** level of accuracy over 600mm then T7 
 | **0.005** | **0.127** | **Some engine work is now doable and parts are beginning to have a fairly finished appearance** |
 | 0.001 | 0.0254 | You can build about any model engine or complex tool with the exception of turbines and other very high rpm |
 
+How many steps is that desired **0.127 mm** given 200 1.8 degree steps per revolution?
+
+| Lead length | Step length | *Steps in  0.127 mm* | Distance at 300rpm |
+|---|---|---|---|
+| 4 mm | 0.02 mm |  _6.35_ | 1.2 m |
+| 5 mm  |  0.025 mm | _5.08_ | 1.5 m/sec |
+
 
 ### See also
 
