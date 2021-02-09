@@ -24,6 +24,15 @@ You can see that T7 isn't bad, but above that it can get ugly, at least for a CN
 * [Micrometer to Millimeter Conversion (um to mm)](https://www.conversion-metric.org/length/micrometer-to-millimeter)
 * [Micrometer to Inches Conversion (um to in)](https://www.inchcalculator.com/convert/micrometer-to-inch/)
 
+So say one wanted to achieve this **bold** level of accuracy over 600mm then T7 helps. Of course there is always a compounding effect of z inaccuracy in x and y, inc any sway.
+
+| in | mm | use |
+| -- | -- | -- |
+| 0.01 | 0.254 | Most hobby work is doable except for engines and complex parts |
+| **0.005** | **0.127** | **Some engine work is now doable and parts are beginning to have a fairly finished appearance** |
+| 0.001 | 0.0254 | You can build about any model engine or complex tool with the exception of turbines and other very high rpm |
+
+
 ### See also
 
 [Tips on designing with (miniature) ballscrews](https://www.machinedesign.com/automation-iiot/article/21829166/tips-on-designing-with-miniature-ballscrews)
