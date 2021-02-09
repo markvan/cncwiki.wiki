@@ -1,3 +1,26 @@
+### [Fab article about ballscrews](https://www.cnczone.com/forums/linear-and-rotary-motion/8813-cnc-software.html)
+
+1 micron (micrometre, µm) = 0.001 millimeters (mm) = 0.0001 centimeters (cm) = 0.000001 meter (m) = 3.9370079 x 10-5 inch and 1 inch = 25400 µm.
+
+Some typical lead variations for different accuracy grades...
+
+| Grade | Lead variation per 300 mm / 12" |
+|---|---|
+|C0 | 3um or 0.0001"  |
+|C3 | 7um or 0.00027" |
+|C5 | 14um or 0.0005" |
+
+Above C5, we enter the rolled ballscrew range. The very best precision rolled screws can reach C5, but these are also quite expensive, not much less than a ground screw.
+
+T7 - 52 um or 0.002" per 300mm / 12"
+T10 - 210 um or 0.008"
+
+You can see that T7 isn't bad, but above that it can get ugly, at least for a CNC machine.
+
+
+[Bearing selector](https://products.emersonbearing.com/viewitems/standard-angular-contact-ball-bearings/light-duty-standard-angular-contact-ball-bearings?)
+
+
 ### Sample Calc
 
 [2.0 Nm closed look Nema 23](https://www.soprolec.com/shop/en/servomotors/74-hybrid-servomotor-20nm.html)
