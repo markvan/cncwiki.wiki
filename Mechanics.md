@@ -34,7 +34,11 @@ So say one wanted to achieve this **bold** level of accuracy over 600mm then T7 
 
 [Accuracy discussed in [cnccookbook.com]](http://s3.cnccookbook.com/MTLatheCNCAccuracy.htm)
 
-How many steps is that desired **0.127 mm** given 200 1.8 degree steps per revolution?
+** Choose T7 with a no-backlash nut.**
+
+### Steps for the desired accuracy
+
+Ignore for the moment microstepping: H many steps is that for our desired **0.127 mm** accuracy, given 200 1.8 degree steps per revolution?
 
 | Lead length | Step length | *Steps in  0.127 mm* | Distance at 300rpm |
 |---|---|---|---|
@@ -42,16 +46,7 @@ How many steps is that desired **0.127 mm** given 200 1.8 degree steps per revol
 | 5 mm  |  0.025 mm | _5.08_ | 1.5 m/sec |
 
 
-### See also
 
-[Tips on designing with (miniature) ballscrews](https://www.machinedesign.com/automation-iiot/article/21829166/tips-on-designing-with-miniature-ballscrews)
-
-[Bearing selector](https://products.emersonbearing.com/viewitems/standard-angular-contact-ball-bearings/light-duty-standard-angular-contact-ball-bearings?)
-
-
-### Stepper power curve ?
-
-[2.0 Nm closed look Nema 23](https://www.soprolec.com/shop/en/servomotors/74-hybrid-servomotor-20nm.html)
 
 ### Step size and speed of travel
 
@@ -89,4 +84,11 @@ According to [Fab article about ballscrews](https://www.cnczone.com/forums/linea
 * [useful purported cnccookbook motor sizing advice](https://www.cnccookbook.com/step-and-servo-motor-sizing-software-for-cnc/)
 * [Lead screws and ball screws [Hackaday]](https://hackaday.com/2018/11/13/mechanisms-lead-screws-and-ball-screws/)
 * [What is backlash and how to measure it [YouTube]](https://www.youtube.com/watch?v=vr8xfpdHiIc&feature=youtu.be)
+* [Tips on designing with (miniature) ballscrews](https://www.machinedesign.com/automation-iiot/article/21829166/tips-on-designing-with-miniature-ballscrews)
+* [Bearing selector](https://products.emersonbearing.com/viewitems/standard-angular-contact-ball-bearings/light-duty-standard-angular-contact-ball-bearings?)
+
+
+Stepper power curve, how did this tie into the above?
+
+[2.0 Nm closed look Nema 23](https://www.soprolec.com/shop/en/servomotors/74-hybrid-servomotor-20nm.html)
 
