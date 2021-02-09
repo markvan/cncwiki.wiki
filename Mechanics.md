@@ -2,7 +2,7 @@
 
 [Fab article about ballscrews](https://www.cnczone.com/forums/linear-and-rotary-motion/8813-cnc-software.html) worth reading provides the following info on ballscrew accuracy, abstracted into tables with some copied words below:
 
-Some typical **lead variations** for different accuracy grades...
+Some **lead variations** for different accuracy grades. In the source this comes with a 'these are worst case' warnign, eg worst case over sections of screw, but surely one takes a patchy worst case as being general. 
 
 Ground ballscrews
 
