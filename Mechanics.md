@@ -95,7 +95,9 @@ Why choose 300 RPM? Max stepper motor torque for this [2.0 Nm closed look Nema 2
 
 
 ### See also
-
+ 
+* [Common ballscrew terms explained](https://www.linearmotiontips.com/common-ball-screw-terms-explained/)
+* [Ballscrew basics](https://www.machinedesign.com/mechanical-motion-systems/article/21835292/ball-screw-speed-basics)
 * [useful purported cnccookbook motor sizing advice](https://www.cnccookbook.com/step-and-servo-motor-sizing-software-for-cnc/)
 * [Lead screws and ball screws [Hackaday]](https://hackaday.com/2018/11/13/mechanisms-lead-screws-and-ball-screws/)
 * [What is backlash and how to measure it [YouTube]](https://www.youtube.com/watch?v=vr8xfpdHiIc&feature=youtu.be)
@@ -105,5 +107,8 @@ Why choose 300 RPM? Max stepper motor torque for this [2.0 Nm closed look Nema 2
 * [Micrometer to Millimeter Conversion (um to mm)](https://www.conversion-metric.org/length/micrometer-to-millimeter)
 * [Micrometer to Inches Conversion (um to in)](https://www.inchcalculator.com/convert/micrometer-to-inch/)
 * [Misc ballscrew advice 1](https://www.cnczone.com/forums/diy-cnc-router-table-machines/89628-ballscrew-1610-2m.html)
+* [The 6 steps of ball screw selection - plenty formula](https://www.tuli-shop.com/blog/ball-screw-selection.html)
+* [What’s the difference between ball screw critical speed and characteristic speed?](https://www.linearmotiontips.com/whats-the-difference-between-ball-screw-critical-speed-and-characteristic-speed/)
+
 
 
