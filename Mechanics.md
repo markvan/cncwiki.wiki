@@ -85,6 +85,9 @@ According to [Fab article about ballscrews](https://www.cnczone.com/forums/linea
 | 4 mm | 0.02 mm | 1.2 m |
 | 5 mm | 0.025  | 1.5 m |
 
+Why choose 300 RPM? Max stepper motor torque for this [2.0 Nm closed look Nema 23](https://www.soprolec.com/shop/en/servomotors/74-hybrid-servomotor-20nm.html)
+<img src="http://www.americanmotiontech.com/Upload/TorqueCurve/573S20_EC_1000.jpg"  width="300"  />
+
 
 
 
@@ -101,6 +104,6 @@ According to [Fab article about ballscrews](https://www.cnczone.com/forums/linea
 * .
 * [Micrometer to Millimeter Conversion (um to mm)](https://www.conversion-metric.org/length/micrometer-to-millimeter)
 * [Micrometer to Inches Conversion (um to in)](https://www.inchcalculator.com/convert/micrometer-to-inch/)
-* Stepper power curve, how did this tie into the above? [2.0 Nm closed look Nema 23](https://www.soprolec.com/shop/en/servomotors/74-hybrid-servomotor-20nm.html)
-<img src="http://www.americanmotiontech.com/Upload/TorqueCurve/573S20_EC_1000.jpg"  width="300"  />
+* [Misc ballscrew advice 1](https://www.cnczone.com/forums/diy-cnc-router-table-machines/89628-ballscrew-1610-2m.html)
+
 
