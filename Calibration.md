@@ -1,0 +1,1 @@
+Basic [youtube vid](https://www.youtube.com/watch?v=F0bgdGh38kY) with accompanying [calculator](https://www.xixxeaon.com/tools/cnc-axis-setup-calibration)
