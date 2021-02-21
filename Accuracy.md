@@ -1,0 +1,1 @@
+[CNC machine stiffness calculator](http://www.mycncuk.com/threads/2214-cnc-machine-stiffness-calculator)
